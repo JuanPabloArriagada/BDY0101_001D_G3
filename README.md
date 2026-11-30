@@ -274,6 +274,13 @@ El mismo contenido está separado en tres archivos, en este orden:
    inserta los 50 documentos de prueba por colección. Repetirlo vuelve a cargar datos.
 3. [03_consultas.mongodb.js](scripts/03_consultas.mongodb.js): contiene las lecturas
    de las colecciones y las cuatro consultas de agregación.
+4. [04_indices.mongodb.js](scripts/04_indices.mongodb.js): crea tres índices
+   para las agregaciones y compara planes con `explain("executionStats")`.
+
+Ejecuta el cuarto archivo después de crear y poblar las colecciones. No borra ni
+modifica documentos. La selección de índices, sus consultas asociadas y la
+lectura de `COLLSCAN`, `IXSCAN` y estadísticas de ejecución se explican en
+[docs/indices_mongodb.md](docs/indices_mongodb.md).
 
 El original se mantiene como respaldo; utiliza los archivos separados como alternativa.
 
